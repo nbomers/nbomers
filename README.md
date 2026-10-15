@@ -9,8 +9,8 @@ CS student (5th semester) at Universität Osnabrück. I build computer vision be
 | Project | What it is | Stack |
 |---|---|---|
 | **[Visual Place Recognition](https://github.com/nbomers/VisualPlaceRecognition)** | One street photo in, one location out. Leakage-free benchmark of 5 pretrained encoders on 330k+ Mapillary images across 6 German cities, with bootstrap confidence intervals and 39 paired comparisons. We found a duplicate-upload issue in Mapillary that inflates recall by up to 11 points. *(team of 3)* | Python · PyTorch · FAISS |
+| **[studip-router](https://github.com/nbomers/studip-router)** | Syncs course files from Stud.IP (the LMS at many German universities) into *your* folder structure: per-course routing rules, renaming templates, incremental sync, never overwrites or deletes. Terminal UI plus CLI, published on PyPI. | Python · Typer · Textual · httpx |
 | **[movienight](https://github.com/nbomers/movienight)** | Movie-night voting app for friend groups: propose films, vote in rounds with deadlines, swipe through candidates. Invite-only accounts, tests and CI, running on my own server. | FastAPI · SQLite · vanilla JS · TMDB |
-| **schnappr** *(in progress)* | Watches classifieds searches and sends only the real deals to Telegram. Prices and scores are computed in code; a local LLM only flags what rules can't see. | Python · local LLM · Telegram |
 
 ### Homelab
 
@@ -24,9 +24,9 @@ A Proxmox server at home with VMs and LXC containers for:
 ### What I work with
 
 - **ML / CV:** Python, PyTorch, FAISS, NumPy, pandas, Jupyter
-- **Backend:** FastAPI, SQLAlchemy, SQLite, REST APIs, JWT
+- **Backend & tools:** FastAPI, SQLAlchemy, SQLite, REST APIs, JWT, Typer, Textual
 - **Infrastructure:** Linux, Proxmox, LXC, systemd, Caddy, Tailscale, Cloudflare Tunnel
-- **Workflow:** Git, GitHub Actions, pytest, ruff, conda
+- **Workflow:** Git, GitHub Actions, pytest, ruff, uv, conda, Claude Code
 
 ### Contact
 

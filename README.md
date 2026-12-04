@@ -1,33 +1,19 @@
 ## Hi, I'm Noah 👋
 
-CS student (5th semester) at Universität Osnabrück. I build computer vision benchmarks and backend services, and I run the servers they live on myself.
+CS student at Universität Osnabrück — computer vision, backend & self-hosted infrastructure.  
+🔭 **Open to working-student positions** in CV/ML or backend.
 
-🔭 **Open to working-student positions** in computer vision / ML or backend & infrastructure.
+### Projects
 
-### Featured projects
-
-| Project | What it is | Stack |
+| Project | Summary | Stack |
 |---|---|---|
-| **[Visual Place Recognition](https://github.com/nbomers/VisualPlaceRecognition)** | One street photo in, one location out. Leakage-free benchmark of 5 pretrained encoders on 330k+ Mapillary images across 6 German cities, with bootstrap confidence intervals and 39 paired comparisons. We found a duplicate-upload issue in Mapillary that inflates recall by up to 11 points. *(team of 3)* | Python · PyTorch · FAISS |
-| **[studip-router](https://github.com/nbomers/studip-router)** | Syncs course files from Stud.IP (the LMS at many German universities) into *your* folder structure: per-course routing rules, renaming templates, incremental sync, never overwrites or deletes. Terminal UI plus CLI, published on PyPI. | Python · Typer · Textual · httpx |
-| **[movienight](https://github.com/nbomers/movienight)** | Movie-night voting app for friend groups: propose films, vote in rounds with deadlines, swipe through candidates. Invite-only accounts, tests and CI, running on my own server. | FastAPI · SQLite · vanilla JS · TMDB |
+| **[Visual Place Recognition](https://github.com/nbomers/VisualPlaceRecognition)** | Leakage-free benchmark of 5 encoders on 330k+ Mapillary images across 6 cities; uncovered duplicate uploads inflating recall by up to 11 pts *(team of 3)* | Python · PyTorch · FAISS |
+| **[studip-router](https://github.com/nbomers/studip-router)** | Incremental Stud.IP file sync with per-course routing rules, CLI & TUI — published on PyPI | Python · Typer · Textual |
+| **[movienight](https://github.com/nbomers/movienight)** | Self-hosted movie-night voting & swipe app with invite-only accounts, CI & Docker | FastAPI · SQLite · vanilla JS |
+| **[claude-skills](https://github.com/nbomers/claude-skills)** | Claude Code skills & plugins: config upgrade audits, serial PR merge trains and a rate-limit guard | Python · TypeScript |
 
-### Homelab
+**Homelab:** Proxmox server running Home Assistant (Zigbee), Paperless-ngx + n8n + local Ollama LLM, and self-hosted apps behind Caddy, Cloudflare Tunnel & Tailscale.
 
-A Proxmox server at home with VMs and LXC containers for:
-
-- Home Assistant with Zigbee devices
-- Document automation: Paperless-ngx + n8n + a local LLM via Ollama
-- Self-hosted web apps behind Caddy and Cloudflare Tunnel
-- Remote access via Tailscale and network-wide DNS filtering
-
-### What I work with
-
-- **ML / CV:** Python, PyTorch, FAISS, NumPy, pandas, Jupyter
-- **Backend & tools:** FastAPI, SQLAlchemy, SQLite, REST APIs, JWT, Typer, Textual
-- **Infrastructure:** Linux, Proxmox, LXC, systemd, Caddy, Tailscale, Cloudflare Tunnel
-- **Workflow:** Git, GitHub Actions, pytest, ruff, uv, conda, Claude Code
-
-### Contact
+**Stack:** Python · PyTorch · FAISS · FastAPI · SQLite · Docker · Linux · GitHub Actions
 
 LinkedIn: [linkedin.com/in/noah-bomers-5761703a8](https://www.linkedin.com/in/noah-bomers-5761703a8)

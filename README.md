@@ -1,6 +1,4 @@
-Hi, 
-I am Noah CS student at Universität Osnabrück — computer vision, backend & self-hosted infrastructure.  
-🔭 **Open to working-student positions** in CV/ML or backend.
+ CS student at Universität Osnabrück specializing in Computer Vision, Machine Learning and AI
 
 | Project | Summary | Stack |
 |---|---|---|
